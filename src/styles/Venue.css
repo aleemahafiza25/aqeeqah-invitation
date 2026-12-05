@@ -1,0 +1,132 @@
+
+/* VENUE PAGE */
+
+.venue-page {
+  position: relative;
+  width: 100%;
+  min-height: 100svh;
+  display: flex;
+  justify-content: center;
+  overflow: hidden;
+  background-image: url('/assets/images/venue-bg.png');
+  background-size: 100% 100%;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* MAIN CONTENT */
+
+.venue-content {
+  position: relative;
+  width: 100%;
+  max-width: 520px;
+  min-height: 100svh;
+  padding: 165px 35px 80px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 20px;
+  color: #57353a;
+}
+
+/* VENUE HEADING */
+
+.venue-title {
+  font-family: 'Allura', cursive;
+  font-size: clamp(48px, 12vw, 60px);
+  font-weight: 600;
+  line-height: 1;
+  color: #8d4654;
+  margin-bottom: 8px;
+}
+
+/* MAP CONTAINER */
+
+.venue-map-card {
+  width: 85%;
+  height: 150px;
+  overflow: hidden;
+  border: 1px solid rgba(190, 145, 150, 0.6);
+  border-radius: 24px;
+  background: #fffaf7;
+  box-shadow: 0 4px 14px rgba(125, 73, 67, 0.1);
+}
+
+.venue-map-card iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+/* FULL ADDRESS */
+
+.venue-address {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  color: #985767;
+}
+
+.venue-address svg {
+  flex-shrink: 0;
+}
+
+.venue-address p {
+  margin: 0;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(19px, 4.8vw, 23px);
+  font-weight: 700;
+  line-height: 1.4;
+  color: #57353a;
+}
+
+/* SMALL MOBILE SCREENS */
+
+@media (max-width: 380px) {
+  .venue-content {
+    padding: 125px 27px 70px;
+    gap: 17px;
+  }
+
+  .venue-title {
+    font-size: 48px;
+  }
+
+  .venue-map-card {
+    height: 240px;
+  }
+
+  .venue-address p {
+    font-size: 19px;
+  }
+}
+
+/* TABLETS AND DESKTOPS */
+
+@media (min-width: 768px) {
+  .venue-map-card {
+    height: 300px;
+  }
+}
+
+.venue-map-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 11px 24px;
+  border: 1px solid #bd9290;
+  border-radius: 30px;
+  background: rgba(255, 249, 241, 0.92);
+  color: #793e49;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  box-shadow: 0 3px 10px rgba(125, 73, 67, 0.08);
+}
+

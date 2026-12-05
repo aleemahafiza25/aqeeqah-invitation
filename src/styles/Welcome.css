@@ -1,0 +1,240 @@
+
+.welcome-page {
+  min-height: 100svh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  background: #f8e9e9;
+  overflow: hidden;
+}
+
+.welcome-frame {
+  position: relative;
+  width: 100%;
+  max-width: 520px;
+  min-height: 100svh;
+
+  background-image: url('/assets/images/welcome-bg.png');
+  background-position: center;
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+}
+
+.welcome-content {
+  position: absolute;
+  inset: 0;
+  text-align: center;
+  color: #673b47;
+}
+
+/* Bismillah Arabic Calligraphy */
+
+.welcome-bismillah {
+  position: absolute;
+  top: 15.5%;
+  left: 0;
+  width: 100%;
+  text-align: center;
+  direction: rtl;
+  font-family: 'Amiri Quran', serif;
+  font-size: 34px;
+  font-weight: 400;
+  color: #171313;
+  line-height: 1.8;
+}
+/* Main Heading */
+
+.welcome-title {
+  position: absolute;
+  top: 20%;
+  left: 0;
+  width: 100%;
+  font-family: 'Allura', cursive;
+  top: 27%;
+  font-size: clamp(68px, 16vw, 88px);
+  font-weight: 600;
+  -webkit-text-stroke: 0.35px;
+  line-height: 0.95;
+  color: #985767;
+}
+
+.welcome-title span {
+  display: block;
+}
+
+/* Decorative Divider */
+
+.welcome-divider {
+  position: absolute;
+  top: 45%;
+  left: 50%;
+  transform: translateX(-50%);
+
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #bd8993;
+  animation: revealCentered 1s ease forwards;
+  animation-delay: 1.2s;
+}
+
+.welcome-divider span {
+  width: 65px;
+  height: 1px;
+  background: #bd8993;
+}
+
+.welcome-divider b {
+  font-size: 15px;
+  font-weight: 400;
+}
+
+/* Invitation Message */
+
+.welcome-description {
+  position: absolute;
+  top: 51%;
+  left: 0;
+  width: 100%;
+  padding: 0 15px;
+
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(19px, 4.5vw, 23px);
+  font-weight: 500;
+  line-height: 1.25;
+  color: #49343a;
+  font-size: clamp(22px, 5.2vw, 27px);
+}
+
+/* Open Invitation Button */
+
+.scroll-indicator {
+  position: absolute;
+  top: 66%;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  width: max-content;
+  color: #985767;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 10px;
+  letter-spacing: 2.5px;
+  font-weight: 600;
+}
+
+.scroll-line {
+  width: 1px;
+  height: 28px;
+  background: #bd8993;
+  animation: scrollPulse 1.6s ease-in-out infinite;
+}
+
+@keyframes scrollPulse {
+  0%, 100% {
+    transform: scaleY(0.6);
+    opacity: 0.5;
+  }
+  50% {
+    transform: scaleY(1);
+    opacity: 1;
+  }
+}
+
+/* Tablet */
+
+@media (min-width: 600px) {
+  .welcome-frame {
+    max-width: 520px;
+  }
+}
+
+/* Small Mobile Screens */
+
+@media (max-width: 360px) {
+  .welcome-title {
+    font-size: 54px;
+  }
+
+  .welcome-divider span {
+    width: 48px;
+  }
+
+  .open-invitation {
+    width: 150px;
+  }
+
+  .welcome-bismillah {
+    font-size: 25px;
+  }
+}
+
+
+/* Welcome content reveal */
+
+.welcome-content > * {
+  opacity: 0;
+  transform: translateY(-35px);
+}
+
+.show-content .welcome-bismillah {
+  animation: revealFromTop 1s ease forwards;
+  animation-delay: 0.3s;
+}
+
+.show-content .welcome-title {
+  animation: revealFromTop 1.2s ease forwards;
+  animation-delay: 0.7s;
+}
+
+.show-content .welcome-divider {
+  animation: revealFromTop 1s ease forwards;
+  animation-delay: 1.2s;
+}
+
+.show-content .welcome-description {
+  animation: revealFromTop 1.2s ease forwards;
+  animation-delay: 1.5s;
+}
+
+.show-content .scroll-indicator {
+  animation: revealFromTop 1s ease forwards;
+  animation-delay: 2s;
+}
+
+@keyframes revealFromTop {
+  from {
+    opacity: 0;
+    transform: translateY(-35px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+.show-content .welcome-divider {
+  animation: revealCentered 1.2s ease forwards;
+  animation-delay: 1.8s;
+}
+
+.show-content .scroll-indicator {
+  animation: revealCentered 1s ease forwards;
+  animation-delay: 2s;
+}
+
+@keyframes revealCentered {
+  from {
+    opacity: 0;
+    transform: translate(-50%, -35px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+}

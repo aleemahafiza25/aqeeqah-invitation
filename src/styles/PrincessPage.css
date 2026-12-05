@@ -1,0 +1,136 @@
+
+.princess-page {
+  position: relative;
+  width: 100%;
+  min-height: 100svh;
+  display: flex;
+  justify-content: center;
+  overflow: hidden;
+  background-image: url('/assets/images/princess-bg.png');
+  background-position: center;
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+}
+
+.princess-content {
+  position: relative;
+  width: 100%;
+  max-width: 520px;
+  min-height: 100svh;
+  text-align: center;
+  color: #573b43;
+}
+
+.princess-heading {
+  position: absolute;
+  top: 13%;
+  left: 0;
+  width: 100%;
+}
+
+.princess-heading h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(27px, 7vw, 34px);
+  font-weight: 500;
+  line-height: 1.05;
+}
+
+.princess-heading h2 span {
+  display: block;
+  color: #895565;
+}
+
+.princess-bow {
+  margin-top: 8px;
+  color: #a66c7b;
+  font-size: 23px;
+}
+
+.princess-name {
+  position: absolute;
+  top: 61%;
+  left: 0;
+  width: 100%;
+  padding: 0 12px;
+  color: #925b6b;
+  font-family: 'Allura', cursive;
+}
+
+.princess-name > span {
+  display: block;
+  font-size: clamp(37px, 9vw, 45px);
+  line-height: 0.9;
+}
+
+.princess-name h1 {
+  font-size: clamp(49px, 12vw, 61px);
+  font-weight: 400;
+  line-height: 0.95;
+}
+
+.princess-name-divider {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  margin-top: 70px;
+  color: #a66c7b;
+}
+
+.princess-name-divider span {
+  width: 55px;
+  height: 1px;
+  background: #c99ba4;
+}
+
+.princess-name-divider b {
+  font-size: 17px;
+  font-weight: 400;
+}
+
+.princess-parents {
+  position: absolute;
+  top: 75%;
+  left: 0;
+  width: 100%;
+  padding: 0 12px;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(19px, 4.8vw, 23px);
+  line-height: 1.15;
+  color: #49343a;
+}
+
+.princess-parents span {
+  display: block;
+}
+
+
+.princess-heading {
+  top: 16%;
+}
+
+.princess-heading h2 {
+  font-size: clamp(32px, 8vw, 40px);
+}
+
+.princess-name {
+  top: 64%;
+}
+
+.princess-name > span {
+  font-size: clamp(42px, 10vw, 50px);
+}
+
+.princess-name h1 {
+  font-size: clamp(56px, 14vw, 70px);
+}
+
+.princess-parents {
+  font-size: clamp(23px, 5.5vw, 28px);
+}
+
+
+.princess-parents {
+  color: #38252b;
+  font-weight: 600;
+}

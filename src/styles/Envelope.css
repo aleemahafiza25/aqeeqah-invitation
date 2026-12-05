@@ -1,0 +1,57 @@
+.envelope-overlay {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100vh;
+  height: 100svh;
+  display: flex;
+  overflow: hidden;
+  z-index: 100;
+  background: transparent;
+}
+
+.envelope-half {
+  width: 50%;
+  height: 100%;
+  display: block;
+  object-fit: fill;
+  flex-shrink: 0;
+}
+
+.envelope-left {
+  object-position: right;
+}
+
+.envelope-right {
+  object-position: left;
+}
+
+
+.envelope-half {
+  transition: transform 1.8s cubic-bezier(0.65, 0, 0.35, 1);
+}
+
+.envelope-overlay {
+  cursor: pointer;
+}
+
+.envelope-overlay.is-opening .envelope-left {
+  transform: translateX(-100%);
+}
+
+.envelope-overlay.is-opening .envelope-right {
+  transform: translateX(100%);
+}
+
+.envelope-tap {
+  position: absolute;
+  top: 62%;
+  left: 50%;
+  transform: translateX(-50%);
+  color: #985767;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 11px;
+  letter-spacing: 3px;
+  white-space: nowrap;
+  pointer-events: none;
+}

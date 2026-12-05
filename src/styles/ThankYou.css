@@ -1,0 +1,147 @@
+
+/* THANK YOU PAGE */
+
+.thankyou-page {
+  position: relative;
+  width: 100%;
+  min-height: 100svh;
+  display: flex;
+  justify-content: center;
+  overflow: hidden;
+  background-image: url('/assets/images/thankyou-bg.png');
+  background-size: 100% 100%;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* CONTENT */
+
+.thankyou-content {
+  position: relative;
+  width: 100%;
+  max-width: 520px;
+  min-height: 100svh;
+  padding: 115px 30px 300px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 17px;
+  color: #57353a;
+  z-index: 1;
+}
+
+/* THANK YOU HEADING */
+
+.thankyou-title {
+  font-family: 'Allura', cursive;
+  font-size: clamp(55px, 13vw, 70px);
+  font-weight: 600;
+  line-height: 1;
+  color: #8d4654;
+  margin: 0;
+}
+
+/* DECORATIVE DIVIDER */
+
+.thankyou-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  width: 65%;
+  color: #a66b77;
+}
+
+.thankyou-divider span {
+  flex: 1;
+  height: 1px;
+  background: rgba(166, 107, 119, 0.55);
+}
+
+.thankyou-divider b {
+  font-size: 22px;
+  font-weight: 400;
+}
+
+/* MESSAGE */
+
+.thankyou-message {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(21px, 5.2vw, 25px);
+  font-weight: 600;
+  line-height: 1.4;
+  color: #57353a;
+  margin: 0;
+}
+
+/* BABY NAME */
+
+.thankyou-baby-name {
+  font-family: 'Allura', cursive;
+  font-size: clamp(37px, 9vw, 48px);
+  font-weight: 600;
+  color: #8d4654;
+  margin: 5px 0 0;
+}
+
+/* CONTACT DETAILS */
+
+.thankyou-contact {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  margin-top: 5px;
+  padding: 10px 20px;
+  border: 1px solid rgba(190, 145, 150, 0.45);
+  border-radius: 18px;
+  background: rgba(255, 249, 244, 0.88);
+  box-shadow: 0 3px 10px rgba(125, 73, 67, 0.06);
+  color: #57353a;
+}
+
+.thankyou-contact p {
+  margin: 0;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 21px;
+  font-weight: 700;
+}
+
+.thankyou-contact a {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #852f43;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.thankyou-contact span {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+/* SMALL MOBILE SCREENS */
+
+@media (max-width: 380px) {
+  .thankyou-content {
+    padding: 105px 24px 270px;
+    gap: 14px;
+  }
+
+  .thankyou-title {
+    font-size: 55px;
+  }
+
+  .thankyou-message {
+    font-size: 21px;
+  }
+
+  .thankyou-contact {
+    padding: 9px 16px;
+  }
+}
