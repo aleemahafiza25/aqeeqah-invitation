@@ -181,3 +181,32 @@ transition: background-size 2s cubic-bezier(0.22, 1, 0.36, 1);
   opacity: 1;
   transform: translateY(0);
 }
+
+.thankyou-credit {
+  position: absolute;
+  bottom: 15px;
+  left: 40px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  z-index: 2;
+}
+
+.thankyou-credit span {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 9px;
+  letter-spacing: 2px;
+  color: #98747a;
+}
+
+.thankyou-credit a {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 17px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  color: #75434f;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
