@@ -17,6 +17,19 @@ transition: background-size 2s cubic-bezier(0.22, 1, 0.36, 1);
 
 .thankyou-page.is-visible {
   background-size: 100% 100%;
+  animation: thankyouBackgroundDrift 18s ease-in-out 2s infinite alternate;
+}
+
+@keyframes thankyouBackgroundDrift {
+  from {
+    background-size: 100% 100%;
+    background-position: center;
+  }
+
+  to {
+    background-size: 103.5% 103.5%;
+    background-position: center;
+  }
 }
 
 /* CONTENT */

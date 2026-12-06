@@ -27,6 +27,17 @@
 
 .venue-page.is-visible::before {
   transform: scale(1);
+  animation: venueBackgroundDrift 18s ease-in-out 2s infinite alternate;
+}
+
+@keyframes venueBackgroundDrift {
+  from {
+    transform: scale(1) translateY(0);
+  }
+
+  to {
+    transform: scale(1.035) translateY(-6px);
+  }
 }
 
 /* MAIN CONTENT */

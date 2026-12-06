@@ -1,8 +1,10 @@
 
 import { useEffect } from 'react';
 
-function useScrollReveal() {
+function useScrollReveal(isEnabled) {
   useEffect(() => {
+    if (!isEnabled) return;
+
     const elements = document.querySelectorAll('.scroll-reveal');
 
     const observer = new IntersectionObserver(
@@ -10,7 +12,8 @@ function useScrollReveal() {
         entries.forEach((entry) => {
           if (entry.isIntersecting) {
             entry.target.classList.add('is-visible');
-            observer.unobserve(entry.target);
+          } else {
+            entry.target.classList.remove('is-visible');
           }
         });
       },
@@ -23,7 +26,7 @@ function useScrollReveal() {
     elements.forEach((element) => observer.observe(element));
 
     return () => observer.disconnect();
-  }, []);
+  }, [isEnabled]);
 }
 
 export default useScrollReveal;

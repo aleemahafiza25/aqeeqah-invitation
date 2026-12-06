@@ -164,8 +164,18 @@ box-shadow:
 
 .event-details-page.is-visible::before {
   transform: scale(1);
+  animation: eventBackgroundDrift 18s ease-in-out 2s infinite alternate;
 }
 
+@keyframes eventBackgroundDrift {
+  from {
+    transform: scale(1) translateY(0);
+  }
+
+  to {
+    transform: scale(1.035) translateY(-6px);
+  }
+}
 .event-info-card {
   transition:
     box-shadow 0.5s ease,

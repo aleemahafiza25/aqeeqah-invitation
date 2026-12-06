@@ -11,9 +11,9 @@ import ThankYou from './pages/ThankYou';
 import MusicControl from './components/MusicControl';
 
 function App() {
-  useScrollReveal();
-
   const [isRevealed, setIsRevealed] = useState(false);
+
+  useScrollReveal(isRevealed);
   const audioRef = useRef(null);
 
 const handleEnvelopeOpen = () => {
