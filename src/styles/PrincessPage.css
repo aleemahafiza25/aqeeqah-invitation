@@ -6,10 +6,30 @@
   display: flex;
   justify-content: center;
   overflow: hidden;
+  background: #fff3f0;
+isolation: isolate;
+  background-position: center;
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+}
+
+/* Animated background layer */
+
+.princess-page::before {
+  content: '';
+  position: absolute;
+  inset: 0;
   background-image: url('/assets/images/princess-bg.png');
   background-position: center;
   background-size: 100% 100%;
   background-repeat: no-repeat;
+  transform: scale(1.08);
+  transition: transform 2s cubic-bezier(0.22, 1, 0.36, 1);
+  z-index: -1;
+}
+
+.princess-page.is-visible::before {
+  transform: scale(1);
 }
 
 .princess-content {
@@ -44,6 +64,7 @@
   margin-top: 8px;
   color: #a66c7b;
   font-size: 23px;
+  animation: bowFloat 4s ease-in-out infinite;
 }
 
 .princess-name {
@@ -54,6 +75,7 @@
   padding: 0 12px;
   color: #925b6b;
   font-family: 'Allura', cursive;
+  animation: princessNameFloat 5s ease-in-out infinite;
 }
 
 .princess-name > span {
@@ -133,4 +155,24 @@
 .princess-parents {
   color: #38252b;
   font-weight: 600;
+}
+
+@keyframes princessNameFloat {
+  0%, 100% {
+    translate: 0 0;
+  }
+
+  50% {
+    translate: 0 -7px;
+  }
+}
+
+@keyframes bowFloat {
+  0%, 100% {
+    translate: 0 0;
+  }
+
+  50% {
+    translate: 0 -5px;
+  }
 }

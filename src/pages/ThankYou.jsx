@@ -4,7 +4,7 @@ import '../styles/ThankYou.css';
 
 function ThankYou() {
   return (
-    <section className="thankyou-page">
+    <section className="thankyou-page scroll-reveal">
       <div className="thankyou-content">
 
         <h1 className="thankyou-title scroll-reveal">

@@ -3,7 +3,7 @@ import '../styles/InvitationPage.css';
 
 function InvitationPage() {
   return (
-    <section className="invitation-page">
+    <section className="invitation-page scroll-reveal">
       <div className="invitation-content">
 
         <p className="invitation-intro scroll-reveal">

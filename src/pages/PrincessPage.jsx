@@ -2,7 +2,7 @@ import '../styles/PrincessPage.css';
 
 function PrincessPage() {
   return (
-    <section className="princess-page">
+    <section className="princess-page scroll-reveal">
       <div className="princess-content">
 
         <div className="princess-heading scroll-reveal">

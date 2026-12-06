@@ -8,10 +8,25 @@
   display: flex;
   justify-content: center;
   overflow: hidden;
+  background: #fff3f0;
+  isolation: isolate;
+}
+
+.venue-page::before {
+  content: '';
+  position: absolute;
+  inset: 0;
   background-image: url('/assets/images/venue-bg.png');
   background-size: 100% 100%;
   background-position: center;
   background-repeat: no-repeat;
+  transform: scale(1.08);
+  transition: transform 2s cubic-bezier(0.22, 1, 0.36, 1);
+  z-index: -1;
+}
+
+.venue-page.is-visible::before {
+  transform: scale(1);
 }
 
 /* MAIN CONTENT */
@@ -130,3 +145,17 @@
   box-shadow: 0 3px 10px rgba(125, 73, 67, 0.08);
 }
 
+
+
+.venue-map-card {
+  opacity: 0;
+  transform: translateY(25px);
+  transition:
+    opacity 1s ease,
+    transform 1s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.venue-map-card.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}

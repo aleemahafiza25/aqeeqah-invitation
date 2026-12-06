@@ -9,9 +9,14 @@
   justify-content: center;
   overflow: hidden;
   background-image: url('/assets/images/thankyou-bg.png');
-  background-size: 100% 100%;
+  background-size: 108% 108%;
+transition: background-size 2s cubic-bezier(0.22, 1, 0.36, 1);
   background-position: center;
   background-repeat: no-repeat;
+}
+
+.thankyou-page.is-visible {
+  background-size: 100% 100%;
 }
 
 /* CONTENT */
@@ -144,4 +149,22 @@
   .thankyou-contact {
     padding: 9px 16px;
   }
+}
+
+
+.thankyou-message,
+.thankyou-baby-name,
+.thankyou-contact {
+  opacity: 0;
+  transform: translateY(20px);
+  transition:
+    opacity 0.9s ease,
+    transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.thankyou-message.is-visible,
+.thankyou-baby-name.is-visible,
+.thankyou-contact.is-visible {
+  opacity: 1;
+  transform: translateY(0);
 }

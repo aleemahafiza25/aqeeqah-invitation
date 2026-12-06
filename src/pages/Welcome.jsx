@@ -4,9 +4,25 @@ import '../styles/Welcome.css';
 function Welcome({ isRevealed }) {
   return (
     <main className={`welcome-page ${isRevealed ? 'show-content' : ''}`}>
-      <div className="welcome-frame">
+<div className="welcome-frame">
 
-        <div className="welcome-content">
+  <img
+    src="/assets/images/welcome-butterfly.png"
+    alt=""
+    className="welcome-butterfly"
+    aria-hidden="true"
+  />
+
+<div className="welcome-petals" aria-hidden="true">
+  <span className="petal petal-one"></span>
+  <span className="petal petal-two"></span>
+  <span className="petal petal-three"></span>
+  <span className="petal petal-four"></span>
+</div>
+
+  <div className="welcome-content">
+
+    
 
 <p className="welcome-bismillah">
   ﷽
